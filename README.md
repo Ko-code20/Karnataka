@@ -55,9 +55,3 @@ about crops, soil types, and weather patterns using Python.
 - Average area: **Madikeri > Hassan > Mangalore**.
 - Coffee area: Mangalore > Hassan > Madikeri; Pepper area: Madikeri > Hassan > Mangalore.
   Differences in cultivated area explain the higher coffee/pepper production.
-
-## 🚀 Getting Started
-
-1. Clone the repository:
-```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
